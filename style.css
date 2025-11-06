@@ -1,0 +1,75 @@
+body {
+  background: url("https://png.pngtree.com/background/20250102/original/pngtree-festive-happy-birthday-frame-with-presents-and-decorations-picture-image_15962314.jpg") no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  font-family: 'Comic Sans MS', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.question {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 1px 1px 4px #000;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #ff6f91;
+  color: white;
+  transition: transform 0.3s, background 0.2s;
+}
+
+button:hover {
+  background-color: #ff9671;
+  transform: scale(1.1);
+}
+
+#birthdayPage {
+  display: none;
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+  color: white;
+  text-shadow: 1px 1px 4px #000;
+}
+
+.teddy img {
+  width: 250px;
+  margin-top: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.8);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+#confettiCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
